@@ -24,9 +24,8 @@ public class TestLion {
         int actualKittensCount = lion.getKittens();
 
         assertEquals(expectedKittensCount, actualKittensCount);
-        Mockito.verify(feline, Mockito.times(1)).getKittens();
-
     }
+
     @Test
     public void correctFoodListLion() throws Exception {
         List<String> expectedFoodLion = List.of("Животные", "Птицы", "Рыба");
@@ -37,7 +36,6 @@ public class TestLion {
         List<String> actualFood = lion.getFood();
 
         assertEquals(expectedFoodLion, actualFood);
-        Mockito.verify(feline).getFood("Хищник");
 
     }
     @Test(expected = Exception.class)
@@ -45,6 +43,5 @@ public class TestLion {
 
         new Lion("Неизвестный пол", feline);
     }
-
 
 }

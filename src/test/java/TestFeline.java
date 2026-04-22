@@ -10,8 +10,7 @@ import static org.junit.Assert.assertEquals;
 
 @RunWith(MockitoJUnitRunner.class)
 public class TestFeline {
-    @Spy
-    private Feline feline;
+    private Feline feline = new Feline();
 
     @Test
     public void correctEatMeat() throws Exception {
